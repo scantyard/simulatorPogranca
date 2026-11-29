@@ -1,4 +1,3 @@
-
 extends Node3D
 
 @onready var player = get_parent()
@@ -10,7 +9,7 @@ extends Node3D
 var inspecting := false
 var inspected_object: Node3D
 
-var mouse_sensitivity := 0.01
+var mouse_sensitivity := 0.008
 var zoom := 1.5
 var min_zoom := 0.6
 var max_zoom := 3.0
@@ -30,8 +29,8 @@ func _input(event):
 
 	if inspecting:
 		if event is InputEventMouseMotion:
-			inspected_object.rotate_y(-event.relative.x * mouse_sensitivity)
-			inspected_object.rotate_x(-event.relative.y * mouse_sensitivity)
+			inspected_object.rotate_y(event.relative.x * mouse_sensitivity)
+			inspected_object.rotate_x(event.relative.y * mouse_sensitivity)
 			inspected_object.rotation.x = clamp(inspected_object.rotation.x, -1.5, 1.5)
 
 		if event is InputEventMouseButton and event.pressed:
@@ -52,12 +51,16 @@ func start_inspection():
 
 	var target = ray.get_collider()
 
-	if not target is Node3D:
+	while target and not target.is_in_group("objects"):
+		target = target.get_parent()
+
+	if target == null or not target is Node3D:
 		return
 
 	inspected_object = target.duplicate() as Node3D
+	target.visible = false
 
-	if inspected_object == null:
+	if not inspected_object:
 		return
 
 	inspecting = true
@@ -75,7 +78,7 @@ func start_inspection():
 
 	crosshair.hide()
 
-	zoom = 1.5
+	zoom = 0.8
 	inspect_point.position.z = -zoom
 
 	inspect_point.add_child(inspected_object)
