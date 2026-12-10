@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://b1o3fajaue0q7" path="res://ASSETS/maptest.glb" id="1_y4uw3"]
 [ext_resource type="PackedScene" uid="uid://cips2eunqgrvg" path="res://SCENES/player.tscn" id="2_pd21d"]
 [ext_resource type="PackedScene" uid="uid://cmyw6lgd64nx8" path="res://ASSETS/chemodan.glb" id="3_x2s6t"]
+[ext_resource type="PackedScene" uid="uid://cgbnr7ty088oq" path="res://ASSETS/ruksak.glb" id="4_jd2n6"]
+[ext_resource type="PackedScene" uid="uid://bkivlissepgwm" path="res://ASSETS/stakanbox.glb" id="5_o846o"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x2s6t"]
 
@@ -69,6 +71,25 @@ metallic = 1.0
 roughness = 0.2
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yl5k6"]
+albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
+roughness = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sjiog"]
+albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ne36o"]
+albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2itiq"]
+albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_20j6k"]
+albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hdica"]
+albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_88yk3"]
 albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
 roughness = 0.2
 
@@ -145,5 +166,31 @@ material_override = SubResource("StandardMaterial3D_ppvah")
 [node name="Cube_004" parent="chemodan" index="4" unique_id=1198904693]
 material_override = SubResource("StandardMaterial3D_yl5k6")
 
+[node name="ruksak" parent="." unique_id=2144717624 instance=ExtResource("4_jd2n6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77181745, 0.74999994, 0.59155834)
+
+[node name="Cube" parent="ruksak" index="0" unique_id=201652457]
+material_override = SubResource("StandardMaterial3D_sjiog")
+
+[node name="Cube_001" parent="ruksak" index="1" unique_id=808737855]
+material_override = SubResource("StandardMaterial3D_ne36o")
+
+[node name="Cube_002" parent="ruksak" index="2" unique_id=931805298]
+material_override = SubResource("StandardMaterial3D_2itiq")
+
+[node name="Cube_003" parent="ruksak" index="3" unique_id=1595955862]
+material_override = SubResource("StandardMaterial3D_20j6k")
+
+[node name="stakanbox" parent="." unique_id=1474481983 instance=ExtResource("5_o846o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.034662, 1.5, -0.20096159)
+
+[node name="Circle" parent="stakanbox" index="0" unique_id=256890276]
+material_override = SubResource("StandardMaterial3D_hdica")
+
+[node name="Circle_001" parent="stakanbox" index="1" unique_id=578174586]
+material_override = SubResource("StandardMaterial3D_88yk3")
+
 [editable path="maptest"]
 [editable path="chemodan"]
+[editable path="ruksak"]
+[editable path="stakanbox"]
