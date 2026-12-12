@@ -6,6 +6,31 @@
 [ext_resource type="PackedScene" uid="uid://cgbnr7ty088oq" path="res://ASSETS/ruksak.glb" id="4_jd2n6"]
 [ext_resource type="PackedScene" uid="uid://bkivlissepgwm" path="res://ASSETS/stakanbox.glb" id="5_o846o"]
 
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_o846o"]
+height = 0.5419922
+radius = 0.266
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tc775"]
+albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yi8wb"]
+albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fopql"]
+metallic = 1.0
+roughness = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ppvah"]
+metallic = 1.0
+roughness = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yl5k6"]
+albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
+roughness = 0.2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.760376, 0.19015503, 0.63549805)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x2s6t"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jd2n6"]
@@ -56,26 +81,9 @@ data = PackedVector3Array(-4, 0, 4, 4, 0, -4, 4, 0, 4, -4, 0, 4, -4, 0, -4, 4, 0
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_20j6k"]
 data = PackedVector3Array(-2.35, 0.79969996, -2.075, -2.55, 0.7748, -1.9749999, -2.35, 0.79969996, -2.175, -2.35, 0.79969996, -2.075, -2.55, 0.7748, -1.875, -2.55, 0.7748, -1.9749999, -2.45, 0.74979997, -1.875, -2.55, 0.74979997, -1.9749999, -2.55, 0.74979997, -1.875, -2.25, 0.74979997, -2.075, -2.55, 0.74979997, -1.9749999, -2.45, 0.74979997, -1.875, -2.55, 0.74979997, -1.9749999, -2.25, 0.74979997, -2.075, -2.1499999, 0.74979997, -2.175, -2.55, 0.74979997, -1.9749999, -2.1499999, 0.74979997, -2.175, -2.35, 0.74979997, -2.175, -2.1499999, 0.74979997, -2.175, -2.25, 0.74979997, -2.075, -1.9310999, 0.74979997, -1.8959, -1.9310999, 0.74979997, -1.8959, -2.25, 0.74979997, -2.075, -2.0311, 0.74979997, -1.8959, -2.1499999, 0.74979997, -2.175, -1.9310999, 0.74979997, -1.8959, -1.9310999, 0.74979997, -1.9958999, -2.25, 0.79969996, -2.075, -2.55, 0.7748, -1.875, -2.35, 0.79969996, -2.075, -2.25, 0.79969996, -2.075, -2.45, 0.7748, -1.875, -2.55, 0.7748, -1.875, -2.1499999, 0.79969996, -2.075, -2.0311, 0.7748, -1.8959, -2.25, 0.79969996, -2.075, -2.1499999, 0.79969996, -2.075, -1.9310999, 0.7748, -1.8959, -2.0311, 0.7748, -1.8959, -1.775, 1.4312999, -2, -2.725, 1.4063, -2, -2.725, 1.4312999, -2, -2.725, 1.4063, -2, -2.75, 1.4312999, -2, -2.725, 1.4312999, -2, -2.725, 1.4063, -2, -2.75, 0.86869997, -2, -2.75, 1.4312999, -2, -2.725, 0.8937, -2, -2.75, 0.86869997, -2, -2.725, 1.4063, -2, -1.775, 0.8937, -2, -2.75, 0.86869997, -2, -2.725, 0.8937, -2, -1.775, 1.4312999, -2, -1.775, 1.4063, -2, -2.725, 1.4063, -2, -2.75, 0.86869997, -2, -1.775, 0.8937, -2, -1.75, 0.86869997, -2, -1.75, 0.86869997, -2, -1.775, 0.8937, -2, -1.775, 1.4063, -2, -1.75, 0.86869997, -2, -1.775, 1.4063, -2, -1.775, 1.4312999, -2, -1.75, 0.86869997, -2, -1.775, 1.4312999, -2, -1.75, 1.4312999, -2, -2.55, 0.7748, -1.875, -2.55, 0.74979997, -1.9749999, -2.55, 0.7748, -1.9749999, -2.55, 0.7748, -1.875, -2.55, 0.74979997, -1.875, -2.55, 0.74979997, -1.9749999, -2.25, 0.74979997, -2.075, -2.45, 0.7748, -1.875, -2.25, 0.79969996, -2.075, -2.25, 0.74979997, -2.075, -2.45, 0.74979997, -1.875, -2.45, 0.7748, -1.875, -2.35, 0.79969996, -2.175, -2.55, 0.74979997, -1.9749999, -2.35, 0.74979997, -2.175, -2.35, 0.79969996, -2.175, -2.55, 0.7748, -1.9749999, -2.55, 0.74979997, -1.9749999, -2.45, 0.7748, -1.875, -2.55, 0.74979997, -1.875, -2.55, 0.7748, -1.875, -2.45, 0.7748, -1.875, -2.45, 0.74979997, -1.875, -2.55, 0.74979997, -1.875, -1.9310999, 0.7748, -1.9958999, -1.9310999, 0.74979997, -1.8959, -1.9310999, 0.7748, -1.8959, -1.9310999, 0.7748, -1.9958999, -1.9310999, 0.74979997, -1.9958999, -1.9310999, 0.74979997, -1.8959, -2.25, 0.79969996, -2.075, -2.0311, 0.74979997, -1.8959, -2.25, 0.74979997, -2.075, -2.25, 0.79969996, -2.075, -2.0311, 0.7748, -1.8959, -2.0311, 0.74979997, -1.8959, -2.1499999, 0.79969996, -2.175, -1.9310999, 0.7748, -1.8959, -2.1499999, 0.79969996, -2.075, -2.1499999, 0.79969996, -2.175, -1.9310999, 0.7748, -1.9958999, -1.9310999, 0.7748, -1.8959, -1.9310999, 0.7748, -1.8959, -2.0311, 0.74979997, -1.8959, -2.0311, 0.7748, -1.8959, -1.9310999, 0.7748, -1.8959, -1.9310999, 0.74979997, -1.8959, -2.0311, 0.74979997, -1.8959, -2.1499999, 0.74979997, -2.175, -1.9310999, 0.7748, -1.9958999, -2.1499999, 0.79969996, -2.175, -2.1499999, 0.74979997, -2.175, -1.9310999, 0.74979997, -1.9958999, -1.9310999, 0.7748, -1.9958999, -1.775, 1.4063, -2, -2.725, 1.4063, -2.0125, -2.725, 1.4063, -2, -1.775, 1.4063, -2, -1.775, 1.4063, -2.0125, -2.725, 1.4063, -2.0125, -1.775, 1.4063, -2.0125, -2.725, 0.8937, -2.0125, -2.725, 1.4063, -2.0125, -1.775, 1.4063, -2.0125, -1.775, 0.8937, -2.0125, -2.725, 0.8937, -2.0125, -1.75, 1.4312999, -2.05, -2.75, 1.4312999, -2, -2.75, 1.4312999, -2.05, -1.75, 1.4312999, -2.05, -2.725, 1.4312999, -2, -2.75, 1.4312999, -2, -2.725, 1.4312999, -2, -1.75, 1.4312999, -2.05, -1.775, 1.4312999, -2, -1.775, 1.4312999, -2, -1.75, 1.4312999, -2.05, -1.75, 1.4312999, -2, -2.1499999, 1.0938, -2.05, -2.35, 1.0938, -2.075, -2.35, 1.0938, -2.05, -2.1499999, 1.0938, -2.05, -2.1499999, 1.0938, -2.075, -2.35, 1.0938, -2.075, -2.75, 1.4312999, -2, -2.75, 0.86869997, -2.05, -2.75, 1.4312999, -2.05, -2.75, 1.4312999, -2, -2.75, 0.86869997, -2, -2.75, 0.86869997, -2.05, -2.75, 0.86869997, -2.05, -1.75, 1.4312999, -2.05, -2.75, 1.4312999, -2.05, -2.75, 0.86869997, -2.05, -1.75, 0.86869997, -2.05, -1.75, 1.4312999, -2.05, -2.1499999, 1.0938, -2.075, -2.35, 0.79969996, -2.075, -2.35, 1.0938, -2.075, -2.35, 0.79969996, -2.075, -2.1499999, 1.0938, -2.075, -2.25, 0.79969996, -2.075, -2.25, 0.79969996, -2.075, -2.1499999, 1.0938, -2.075, -2.1499999, 0.79969996, -2.075, -1.75, 0.86869997, -2.05, -1.75, 1.4312999, -2, -1.75, 1.4312999, -2.05, -1.75, 0.86869997, -2.05, -1.75, 0.86869997, -2, -1.75, 1.4312999, -2, -1.75, 0.86869997, -2.05, -2.75, 0.86869997, -2, -1.75, 0.86869997, -2, -1.75, 0.86869997, -2.05, -2.75, 0.86869997, -2.05, -2.75, 0.86869997, -2, -2.725, 0.8937, -2, -1.775, 0.8937, -2.0125, -1.775, 0.8937, -2, -2.725, 0.8937, -2, -2.725, 0.8937, -2.0125, -1.775, 0.8937, -2.0125, -1.775, 0.8937, -2, -1.775, 1.4063, -2.0125, -1.775, 1.4063, -2, -1.775, 0.8937, -2, -1.775, 0.8937, -2.0125, -1.775, 1.4063, -2.0125, -2.725, 1.4063, -2, -2.725, 0.8937, -2.0125, -2.725, 0.8937, -2, -2.725, 1.4063, -2, -2.725, 1.4063, -2.0125, -2.725, 0.8937, -2.0125, -2.35, 1.2062, -2.1043, -2.1499999, 1.1355, -2.175, -2.1499999, 1.2062, -2.1043, -2.35, 1.2062, -2.1043, -2.35, 1.1355, -2.175, -2.1499999, 1.1355, -2.175, -2.35, 1.0938, -2.05, -2.35, 1.2062, -2.1043, -2.35, 1.2062, -2.05, -2.35, 1.0938, -2.075, -2.35, 1.2062, -2.1043, -2.35, 1.0938, -2.05, -2.35, 1.2062, -2.1043, -2.35, 1.0938, -2.075, -2.35, 0.79969996, -2.175, -2.35, 0.79969996, -2.175, -2.35, 1.0938, -2.075, -2.35, 0.79969996, -2.075, -2.35, 1.2062, -2.1043, -2.35, 0.79969996, -2.175, -2.35, 1.1355, -2.175, -2.35, 0.79969996, -2.175, -2.1499999, 1.1355, -2.175, -2.35, 1.1355, -2.175, -2.35, 0.79969996, -2.175, -2.1499999, 0.79969996, -2.175, -2.1499999, 1.1355, -2.175, -2.1499999, 0.79969996, -2.175, -2.35, 0.79969996, -2.175, -2.35, 0.74979997, -2.175, -2.1499999, 0.79969996, -2.175, -2.35, 0.74979997, -2.175, -2.1499999, 0.74979997, -2.175, -2.1499999, 1.2062, -2.05, -2.35, 1.2062, -2.1043, -2.1499999, 1.2062, -2.1043, -2.1499999, 1.2062, -2.05, -2.35, 1.2062, -2.05, -2.35, 1.2062, -2.1043, -2.1499999, 1.0938, -2.075, -2.1499999, 0.79969996, -2.175, -2.1499999, 0.79969996, -2.075, -2.1499999, 1.0938, -2.075, -2.1499999, 1.2062, -2.1043, -2.1499999, 0.79969996, -2.175, -2.1499999, 0.79969996, -2.175, -2.1499999, 1.2062, -2.1043, -2.1499999, 1.1355, -2.175, -2.1499999, 1.0938, -2.075, -2.1499999, 1.0938, -2.05, -2.1499999, 1.2062, -2.1043, -2.1499999, 1.2062, -2.1043, -2.1499999, 1.0938, -2.05, -2.1499999, 1.2062, -2.05)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tc775"]
-albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yi8wb"]
-albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fopql"]
-metallic = 1.0
-roughness = 0.2
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ppvah"]
-metallic = 1.0
-roughness = 0.2
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yl5k6"]
-albedo_color = Color(0.3137255, 0.2509804, 0.1254902, 1)
-roughness = 0.2
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
-size = Vector3(0.760376, 0.19015503, 0.63549805)
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_5ds7n"]
+height = 0.5338135
+radius = 0.24853516
 
 [node name="Node3D" type="Node3D" unique_id=682460443]
 
@@ -88,25 +96,54 @@ directional_shadow_max_distance = 20.0
 [node name="Player" parent="." unique_id=873943897 instance=ExtResource("2_pd21d")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0018201, 0.99163365, 1.0017751)
 
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1555305133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0103903, 0.7631836, 0.5021539)
+shape = SubResource("CylinderShape3D_o846o")
+
 [node name="maptest" parent="." unique_id=1777535336 instance=ExtResource("1_y4uw3")]
 
-[node name="Cube_001" parent="maptest" index="0" unique_id=684091267]
+[node name="chemodan" parent="maptest" unique_id=266525339 groups=["objects"] instance=ExtResource("3_x2s6t")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1, 0.765, 1.25)
+
+[node name="Cube" parent="maptest/chemodan" index="0" unique_id=234624233]
+material_override = SubResource("StandardMaterial3D_tc775")
+
+[node name="Cube_001" parent="maptest/chemodan" index="1" unique_id=661201465]
+material_override = SubResource("StandardMaterial3D_yi8wb")
+
+[node name="Cube_002" parent="maptest/chemodan" index="2" unique_id=260534143]
+material_override = SubResource("StandardMaterial3D_fopql")
+
+[node name="Cube_003" parent="maptest/chemodan" index="3" unique_id=1002609968]
+material_override = SubResource("StandardMaterial3D_ppvah")
+
+[node name="Cube_004" parent="maptest/chemodan" index="4" unique_id=1305192755]
+material_override = SubResource("StandardMaterial3D_yl5k6")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="maptest/chemodan" unique_id=1271601305]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="maptest/chemodan/StaticBody3D" unique_id=1465460194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001159668, 0.00773561, 0.040161133)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="Cube_001" parent="maptest" index="1" unique_id=1195019323]
 material_override = SubResource("StandardMaterial3D_x2s6t")
 material_overlay = SubResource("StandardMaterial3D_jd2n6")
 
-[node name="Cube_002" parent="maptest" index="1" unique_id=1942031160]
+[node name="Cube_002" parent="maptest" index="2" unique_id=342230345]
 material_override = SubResource("StandardMaterial3D_lypr3")
 
-[node name="Cube_003" parent="maptest" index="2" unique_id=1933921854]
+[node name="Cube_003" parent="maptest" index="3" unique_id=1242258510]
 material_override = SubResource("StandardMaterial3D_pd21d")
 
-[node name="Cube_004" parent="maptest" index="3" unique_id=909597503]
+[node name="Cube_004" parent="maptest" index="4" unique_id=1447702676]
 material_override = SubResource("StandardMaterial3D_3ab2d")
 
-[node name="Cube_005" parent="maptest" index="4" unique_id=2130929026]
+[node name="Cube_005" parent="maptest" index="5" unique_id=600055275]
 material_override = SubResource("StandardMaterial3D_inijg")
 
-[node name="Cube_006" parent="maptest" index="5" unique_id=822904129]
+[node name="Cube_006" parent="maptest" index="6" unique_id=954315253]
 material_override = SubResource("StandardMaterial3D_o846o")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="maptest" unique_id=1968959063]
@@ -132,36 +169,18 @@ shape = SubResource("ConcavePolygonShape3D_inijg")
 [node name="CollisionShape3D6" type="CollisionShape3D" parent="maptest/StaticBody3D" unique_id=653877673]
 shape = SubResource("ConcavePolygonShape3D_20j6k")
 
-[node name="chemodan" parent="." unique_id=266525339 groups=["objects"] instance=ExtResource("3_x2s6t")]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1, 0.765, 1.25)
-
-[node name="Cube" parent="chemodan" index="0" unique_id=1457225526]
-material_override = SubResource("StandardMaterial3D_tc775")
-
-[node name="Cube_001" parent="chemodan" index="1" unique_id=1814526191]
-material_override = SubResource("StandardMaterial3D_yi8wb")
-
-[node name="Cube_002" parent="chemodan" index="2" unique_id=1823958431]
-material_override = SubResource("StandardMaterial3D_fopql")
-
-[node name="Cube_003" parent="chemodan" index="3" unique_id=1790641763]
-material_override = SubResource("StandardMaterial3D_ppvah")
-
-[node name="Cube_004" parent="chemodan" index="4" unique_id=1198904693]
-material_override = SubResource("StandardMaterial3D_yl5k6")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="chemodan" unique_id=1271601305]
-collision_layer = 2
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="chemodan/StaticBody3D" unique_id=1465460194]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001159668, 0.00773561, 0.040161133)
-shape = SubResource("BoxShape3D_g4v7s")
-
-[node name="stakanbox" parent="." unique_id=1474481983 instance=ExtResource("5_o846o")]
+[node name="stakanbox" parent="." unique_id=1474481983 groups=["objects"] instance=ExtResource("5_o846o")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0103903, 0.5, 0.5021539)
 
-[node name="ruksak" parent="." unique_id=2144717624 instance=ExtResource("4_jd2n6")]
+[node name="StaticBody3D" type="StaticBody3D" parent="stakanbox" unique_id=141425510]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="stakanbox/StaticBody3D" unique_id=1466589522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.26141357, 0)
+shape = SubResource("CylinderShape3D_5ds7n")
+
+[node name="ruksak" parent="." unique_id=2144717624 groups=["objects"] instance=ExtResource("4_jd2n6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8911607, 1.7499998, -0.3339045)
 
 [editable path="maptest"]
-[editable path="chemodan"]
+[editable path="maptest/chemodan"]

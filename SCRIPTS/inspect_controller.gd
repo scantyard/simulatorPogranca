@@ -8,11 +8,18 @@ extends Node3D
 
 var inspecting := false
 var inspected_object: Node3D
-
 var mouse_sensitivity := 0.008
 var zoom := 1.5
 var min_zoom := 0.6
 var max_zoom := 3.0
+
+var global_target: Node3D
+var gtp: Vector3
+var saved_transform: Transform3D
+var is_sus: bool = 0
+
+
+var pi: float = 3.14159265358979323846264 #Кто придумал в годоте считать углы в радианах я бы ножом его зарезал
 
 var old_mouse_mode: Input.MouseMode
 var old_player_physics := true
@@ -29,10 +36,11 @@ func _input(event):
 
 	if inspecting:
 		if event is InputEventMouseMotion:
-			inspected_object.rotate_y(event.relative.x * mouse_sensitivity)
-			inspected_object.rotate_x(event.relative.y * mouse_sensitivity)
-			inspected_object.rotation.x = clamp(inspected_object.rotation.x, -1.5, 1.5)
-
+			inspected_object.rotate_y(-event.relative.x * mouse_sensitivity)
+			inspected_object.rotate_x(-event.relative.y * mouse_sensitivity)
+			inspected_object.rotation.x = clamp(inspected_object.rotation.x, -5*pi/6, 5*pi/6)
+			inspected_object.rotation.y = clamp(inspected_object.rotation.y, -5*pi/6, 5*pi/6)
+			inspected_object.rotation.z = clamp(inspected_object.rotation.z, -5*pi/6, 5*pi/6)
 		if event is InputEventMouseButton and event.pressed:
 			if event.button_index == MOUSE_BUTTON_WHEEL_UP:
 				zoom = max(min_zoom, zoom - 0.15)
@@ -50,6 +58,9 @@ func start_inspection():
 		return
 
 	var target = ray.get_collider()
+	
+	print("Попадание: ", target)
+	print("Родитель: ", target.get_parent())
 
 	while target and not target.is_in_group("objects"):
 		target = target.get_parent()
@@ -59,6 +70,9 @@ func start_inspection():
 
 	inspected_object = target.duplicate() as Node3D
 	target.visible = false
+	global_target = target
+	gtp = target.position
+	
 
 	if not inspected_object:
 		return
@@ -80,9 +94,11 @@ func start_inspection():
 
 	zoom = 0.8
 	inspect_point.position.z = -zoom
-
+	
+	saved_transform = target.global_transform
 	inspect_point.add_child(inspected_object)
 	inspected_object.transform = Transform3D.IDENTITY
+	
 
 	disable_object_collisions(inspected_object)
 
@@ -109,12 +125,18 @@ func stop_inspection():
 	inspecting = false
 
 	inspected_object.queue_free()
+	inspected_object.transform = saved_transform
 	inspected_object = null
 
 	crosshair.show()
+	
+	global_target.global_position = gtp
+	global_target.visible = true
 
 	player.set_physics_process(old_player_physics)
 	player.set_process_input(old_player_input)
 	player.set_process_unhandled_input(old_player_unhandled_input)
 
 	Input.mouse_mode = old_mouse_mode
+
+	
