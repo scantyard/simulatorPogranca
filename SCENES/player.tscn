@@ -50,13 +50,16 @@ current = true
 fov = 73.35796
 far = 100.0
 
-[node name="Marker3D" type="Marker3D" parent="Node3D/Camera3D" unique_id=264409663]
+[node name="inspection_marker" type="Marker3D" parent="Node3D/Camera3D" unique_id=264409663]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.5)
 
 [node name="RayCast3D" type="RayCast3D" parent="Node3D/Camera3D" unique_id=607348675]
 target_position = Vector3(0, 0, -1.5)
 collision_mask = 2
 collide_with_areas = true
+
+[node name="grab_marker" type="Marker3D" parent="Node3D/Camera3D" unique_id=770371602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.47940576, -0.11206584, -0.3320604)
 
 [node name="Control" type="Control" parent="Node3D" unique_id=1935796194]
 layout_mode = 3
